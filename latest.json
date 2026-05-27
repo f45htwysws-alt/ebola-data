@@ -1,0 +1,11 @@
+{
+  "cases": [
+    { "date": "2024-01-01", "country": "Guinea", "cases": 3 },
+    { "date": "2024-01-02", "country": "Guinea", "cases": 5 },
+    { "date": "2024-01-03", "country": "Sierra Leone", "cases": 2 }
+  ],
+  "meta": {
+    "source": "initial-sample",
+    "last_update": "2024-01-03"
+  }
+}
